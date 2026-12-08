@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./theme/colors.css";
+
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-page text-ink antialiased;
+}
+
+/*
+ * Chrome-style "tab" for the active sidebar item: it is filled with the page
+ * colour and has concave curves top & bottom so it melts into the content area.
+ */
+.nav-tab { position: relative; }
+.nav-tab::before,
+.nav-tab::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+.nav-tab::before {
+  top: -20px;
+  background: radial-gradient(circle at 0 0, transparent 19.5px, var(--color-page) 20px);
+}
+.nav-tab::after {
+  bottom: -20px;
+  background: radial-gradient(circle at 0 100%, transparent 19.5px, var(--color-page) 20px);
+}
+
+/* Hide the native scrollbar (all engines); <ScrollArea> draws its own. */
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

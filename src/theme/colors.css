@@ -1,0 +1,40 @@
+/*
+ * CENTRALIZED COLOR FILE
+ * Every colour in the app comes from here. Change a value once and the
+ * whole UI updates. Use via Tailwind classes: bg-primary-600, text-ink, ...
+ */
+@theme {
+  /* Brand (derived from the sidebar blue) */
+  --color-primary-50:  #eef1fa;
+  --color-primary-100: #dde3f4;
+  --color-primary-500: #4d62ad;
+  --color-primary-600: #3b4b88;
+  --color-primary-700: #2f3d70;
+
+  /* Surfaces */
+  --color-page:    #f8fafc;
+  --color-surface: #ffffff;
+  --color-line:    #e2e8f0;
+  --color-field:   #b4bfce; /* outline of inputs / dropdowns / textareas (a notch darker than line) */
+
+  /* Text */
+  --color-ink:   #0f172a;
+  --color-muted: #64748b;
+
+  /* Sidebar */
+  --color-sidebar:        #3b4b88;
+  --color-sidebar-hover:  #3f5597;
+  --color-sidebar-active: #3f5597;
+  --color-sidebar-text:   #ffffff;
+  --color-sidebar-accent: #4da8e0; /* module icons / highlights */
+  --color-sidebar-section: #33427a; /* background of an opened module */
+  --color-sidebar-tile:    #4a5b9c; /* module icon tile */
+  --color-sidebar-line:    #5d6eab; /* guide line + dividers */
+  --color-sidebar-sub:     #c9d2f0; /* sub-module text */
+
+  /* Status */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger:  #dc2626;
+  --color-info:    #0284c7;
+}
